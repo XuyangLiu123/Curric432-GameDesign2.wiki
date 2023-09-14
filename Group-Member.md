@@ -1,6 +1,6 @@
 # **Producer: Xuyang Liu (Leo)**
 ## About Me
-Hi!! My name is Xuyang Liu and you can just call me Leo! I am a computer science and data science major senior student.
+Hi!! My name is Xuyang Liu, and you can just call me Leo! I am a computer science and data science major senior student.
 
 ## Types of games
 I am more inclined to create video games, and I hope that the games we produce will be more strategic. Of course, I can also fully accept making board games.
@@ -37,3 +37,6 @@ I would be open to working on either an analog or digital game this semester, I 
 
 ## Skills
 I think my preferred roles would be either designer or artist. I want to work on the design process of the game, creating and tuning mechanics, ideas, and gameplay which is what I mostly worked on in game design 1. I'd also potentially be interested in working on art for a game, although I don't have too much experience. I would be fine being the project manager as well and overseeing the larger picture of the game, and I would prefer to not be the programmer as I don't really have any experience working in game engines or coding games in general.
+
+# **Programmer: Maxwell Doss**
+I'm open to making any type of game, board game or table top. My favorite part of game design is the collaborative process. I like coding, but unfortunately I haven't worked with Unity or have a device capable of using it. I'm decent enough at pixel art and could make something good with that. As a producer, I could definitely make sure everything is on track and feasibly deliverable. Preferably, I like game design the most with coming up with mechanics and interactions.
