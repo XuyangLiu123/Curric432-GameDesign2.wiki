@@ -17,3 +17,7 @@ Initially, we introduced our enemy as the infamous "Evil Snowman," a frosty foe 
 When it comes to creating captivating gameplay, sometimes it's best to draw inspiration from timeless classics. In our quest to develop an exciting and immersive gaming experience, we've turned to legendary titles like Pac-Man and Labyrinth for inspiration.
 
 ## Game mechanics
+In our quest to develop an exciting and immersive gaming experience, we've turned to legendary titles like Pac-Man and Labyrinth for inspiration.
+
+## Prototype
+To breathe life into our concept, we started with a simple yet effective technique. We printed out a 7x7 square grid, which serves as the canvas for our virtual world—a placeholder for what will eventually become our game map. Different colored building blocks became our versatile tools. (player, items, enemies)
