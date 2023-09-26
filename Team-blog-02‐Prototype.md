@@ -21,3 +21,4 @@ In our quest to develop an exciting and immersive gaming experience, we've turne
 
 ## Prototype
 To breathe life into our concept, we started with a simple yet effective technique. We printed out a 7x7 square grid, which serves as the canvas for our virtual world—a placeholder for what will eventually become our game map. Different colored building blocks became our versatile tools. (player, items, enemies)
+![IMG_0769](https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/109625714/69d53f39-11e1-4dec-8a11-1528c0e46eb7)
