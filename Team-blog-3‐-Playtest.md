@@ -22,3 +22,18 @@
 5. Define the core theme and experience you want the game to deliver to players to ensure cohesive and immersive gameplay.
 6. Seasonal obstacles, such as ice obstacles that move players backward two squares, can introduce variety and thematic consistency to the game.
 
+
+# Facing problem:
+Our programmer didn't show up, do we have to change our game?
+## Solutions:
+1. Change to a board game
+2. Try to make a unity game with simpler mechanics
+3. Try to use Bitsy or Puzzle Script
+
+# Teacher's suggestions:
+1. Try to be more ambitious
+2. Try to connect theory (Gee's principle)
+3. Try to add more complicated mechanics
+4. You can change your game if it is not workable
+
+
