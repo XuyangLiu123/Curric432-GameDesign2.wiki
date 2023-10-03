@@ -31,13 +31,24 @@ I have a keen interest in social media and the power it holds for game promotion
 ### Research
 Incorporating Gee's principle of "Learning by Design" into my project is a pivotal aspect of my academic interest. This theory emphasizes the powerful learning potential of video games. By implementing this principle, I aim to create a game that not only entertains but also engages players in meaningful learning experiences, fostering critical thinking and problem-solving skills. Furthermore, I'm captivated by the idea of integrating museum interactive devices into my project. If I can create an augmented reality (AR) game set within a museum environment, it would be a fantastic way to bridge the gap between education and entertainment.
 
-# **Designer: Bela Braddock**
-## Game Interests
-I would be open to working on either an analog or digital game this semester, I enjoy analog style games such as board games or card games whether physical or digital versions and I think working on a game like that would be fun, but I'd be interested in going towards other digital game types as well. As for genres of games I'm pretty open to ideas. I'd be interested in working on a ccg style game but I think that would be too large of a project for the scope of this course unless it was reduced to just one or two pre-set decks that could be played. Otherwise I'm not too sure, I think I would be interested in working on gameplay for a variety of game types.
-
+# **Designer: Bruce Huang**
+## About Me
+Hi! My name is Bruce Huang and I am a senior studying **Communication Arts: Radio-TV-Film** with a certificate in **Game Design**.
+## Interests
+I am very interested in both video games and board games, so doing either of them makes no difference to me.
+### Video Game
+I have played many 2D/2.5D action games and roguelike games. I like games with strong storylines and convey messages.
+### Board Game
+I enjoy different types of tabletop games, especially those abstract strategic ones like: _Azul_, _Patchwork_, etc.
 ## Skills
-I think my preferred roles would be either designer or artist. I want to work on the design process of the game, creating and tuning mechanics, ideas, and gameplay which is what I mostly worked on in game design 1. I'd also potentially be interested in working on art for a game, although I don't have too much experience. I would be fine being the project manager as well and overseeing the larger picture of the game, and I would prefer to not be the programmer as I don't really have any experience working in game engines or coding games in general.
+### Design
+I have some experience in game design. I spent the past summer in Funplus, a game production company, as a game designer intern. Also, I attended one game jam as the only game designer on the team. **Level design** is what I feel most passionate about in game design, while I also explore a lot in **system**, **battle**, and **world design**. In addition, what I learned in com arts has helped me a lot in **visual storytelling** and **interacting **with audiences.
+### Project Management
+As the team leader, I was able to manage the team and create one game within 48 hours in the game jam. Also, I observed and learned what my project manager did when I was interning in a mature team in the game industry.
+### Art & Programming
+Unfortunately, I have limited skill and experience in both game art and programming. I have basic knowledge in programming languages like Java but not enough to use them in game development. I am also learning 3D modeling and pixel art at the same time. I haven't used them in game production but I can try my best to do so if needed. :D
 
 # **Programmer: Maxwell Doss**
 ## About Me, Game Interest, and Skills
 I'm open to making any type of game, board game or table top. My favorite part of game design is the collaborative process. I like coding, but unfortunately I haven't worked with Unity or have a device capable of using it. I'm decent enough at pixel art and could make something good with that. As a producer, I could definitely make sure everything is on track and feasibly deliverable. Preferably, I like game design the most with coming up with mechanics and interactions.
+
