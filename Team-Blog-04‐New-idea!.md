@@ -11,6 +11,12 @@ The biggest change comes in the form of our protagonist and the game's narrative
 
 They will embark on an epic journey, one that transcends time and space. Boarding a time machine, they will travel back in time to address critical issues contributing to the environmental crisis. Their mission is clear: plant trees, transition to electric cars, and take actions that can alter the course of history.
 
+## Change in Game Mechanics:
+We added a lot of new mechanics into the game for this iteration. The basic loop of the game is quite simple: the protagonist meets the obstacle (by observing or talking to NPCs) and tries to solve the problem (by solving puzzle games or fighting enemies)
+
+We take inspiration from classical games like “Push the Box” and others to form our small but interesting puzzle games. By doing so, we believe that they would make the game more entertaining, instead of simply running on the map trying to get the item without an ultimate goal. By changing the mechanics, it provides players with a goal and a reason for them to go forward and solve those obstacles. The tiny puzzle games within the game make it interesting and challenging for players to go through each level.
+
+
 ## The Challenge: Limited Alterations, Maximum Impact
 
 Just like in our previous concept, our hero can only return to one day each in spring, summer, autumn, and winter. This limitation adds an exciting twist to the gameplay. You'll need to think strategically, making the most of the time you have in each season to address environmental challenges and make the world a better place.
