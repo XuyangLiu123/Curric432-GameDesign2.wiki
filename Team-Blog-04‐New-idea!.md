@@ -1,0 +1,30 @@
+# Update!
+While we initially embarked on a journey through the seasons in Madison, we have decided to shift our focus to a more pressing and global issue: environmental conservation and combating global warming.
+
+## What Stays the Same: A Turn-Based Adventure Through Four Seasons
+
+First, let's talk about what remains unchanged in our game. We're still committed to delivering a captivating turn-based gaming experience that revolves around the four seasons: spring, summer, autumn, and winter. Each season will continue to play a crucial role in the gameplay, challenging you with unique puzzles and environmental obstacles.
+
+## What's Different: A New Protagonist, a Bigger Mission
+
+The biggest change comes in the form of our protagonist and the game's narrative. Instead of Madison, our new hero finds themselves in a wilderness devastated by the consequences of global warming. The world is on the brink of an apocalypse, all because of human negligence in environmental conservation. Witnessing the devastating effects of climate change, our hero is determined to make a change and save the Earth.
+
+They will embark on an epic journey, one that transcends time and space. Boarding a time machine, they will travel back in time to address critical issues contributing to the environmental crisis. Their mission is clear: plant trees, transition to electric cars, and take actions that can alter the course of history.
+
+## The Challenge: Limited Alterations, Maximum Impact
+
+Just like in our previous concept, our hero can only return to one day each in spring, summer, autumn, and winter. This limitation adds an exciting twist to the gameplay. You'll need to think strategically, making the most of the time you have in each season to address environmental challenges and make the world a better place.
+
+# Why the Change?
+
+The decision to shift our game's focus was driven by the urgency of the global climate crisis. We believe that as game developers, we have a unique platform to raise awareness about crucial issues and inspire change. By placing you in the shoes of our hero, we hope to convey the message that every action, no matter how small, can contribute to a more sustainable future.
+
+We're incredibly excited about this new direction, and we can't wait to share more details about the game's development 
+Let's embark on this meaningful journey to combat global warming, one turn at a time.
+
+
+
+
+
+
+
