@@ -47,11 +47,12 @@ the activities for summer will be watering the plant and pest control.
 <img width="152" alt="image" src="https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/109625714/0421397c-a0b9-4f09-9ed7-151a5d156289">
 
 
-Autumn (Harvesting):
+## Autumn (Harvesting):
 - Collecting: As autumn arrives, the player can harvest the fully grown trees and flowers. They need to collect the produce before the season changes.
   
-Winter (Snow Removal):
+## Winter (Snow Removal):
 - Snow Removal: Winter brings snow that covers the landscape. The player must clear paths by shoveling snow and allowing access to different areas (like the place you plant your tree). However, there is ice under snow. When a player steps on the ice, they can only move forward until they hit a wall or reach an area where there is no ice.
+
 
 
 
