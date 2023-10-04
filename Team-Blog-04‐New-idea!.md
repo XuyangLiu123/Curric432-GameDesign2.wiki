@@ -1,5 +1,5 @@
 # Update!
-## Idea 1:
+# Idea 1:
 While we initially embarked on a journey through the seasons in Madison, we have decided to shift our focus to a more pressing and global issue: environmental conservation and combating global warming.
 
 ## What Stays the Same: A Turn-Based Adventure Through Four Seasons
@@ -22,13 +22,21 @@ We take inspiration from classical games like “Push the Box” and others to f
 
 Just like in our previous concept, our hero can only return to one day each in spring, summer, autumn, and winter. This limitation adds an exciting twist to the gameplay. You'll need to think strategically, making the most of the time you have in each season to address environmental challenges and make the world a better place.
 
-# Why the Change?
+## Why the Change?
 
 The decision to shift our game's focus was driven by the urgency of the global climate crisis. We believe that as game developers, we have a unique platform to raise awareness about crucial issues and inspire change. By placing you in the shoes of our hero, we hope to convey the message that every action, no matter how small, can contribute to a more sustainable future.
 
 We're incredibly excited about this new direction, and we can't wait to share more details about the game's development 
 Let's embark on this meaningful journey to combat global warming, one turn at a time.
 
+# Idea 2:
+This idea only focuses on one environment protect activity from the previous idea, which is planting trees. The player needs to plant trees through four seasons. There are several activities related to planting trees in four seasons.
+## Spring:
+the activity for spring will be putting the seeds to some specific spots. This is a box-push game. The player needs to push the rocks in the map to clear a path so that they can push the seeds to the spots.
+There will be three kinds of items on the map:\
+1. Seeds that need to be pushed to some specific spots\
+2. Rocks that are pushable, you need to push these rocks to clear a path to the specific spots.\
+3. Walls that aren't pushable.\
 
 
 
