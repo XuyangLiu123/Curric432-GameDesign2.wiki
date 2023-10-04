@@ -29,7 +29,7 @@ The decision to shift our game's focus was driven by the urgency of the global c
 We're incredibly excited about this new direction, and we can't wait to share more details about the game's development 
 Let's embark on this meaningful journey to combat global warming, one turn at a time.
 
-# Idea 2:
+# Idea 2
 This idea only focuses on one environment protect activity from the previous idea, which is planting trees. The player needs to plant trees through four seasons. There are several activities related to planting trees in four seasons.
 ## Spring:
 the activity for spring will be putting the seeds to some specific spots. This is a box-push game. The player needs to push the rocks in the map to clear a path so that they can push the seeds to the spots.
