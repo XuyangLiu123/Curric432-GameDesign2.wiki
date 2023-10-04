@@ -33,10 +33,13 @@ Let's embark on this meaningful journey to combat global warming, one turn at a 
 This idea only focuses on one environment protect activity from the previous idea, which is planting trees. The player needs to plant trees through four seasons. There are several activities related to planting trees in four seasons.
 ## Spring:
 the activity for spring will be putting the seeds to some specific spots. This is a box-push game. The player needs to push the rocks in the map to clear a path so that they can push the seeds to the spots.
-There will be three kinds of items on the map:\
-1. Seeds that need to be pushed to some specific spots\
-2. Rocks that are pushable, you need to push these rocks to clear a path to the specific spots.\
-3. Walls that aren't pushable.\
+There will be three kinds of items on the map:
+1. Seeds that need to be pushed to some specific spots
+2. Rocks that are pushable, you need to push these rocks to clear a path to the specific spots.
+3. Walls that aren't pushable.
+
+## Summer:
+the activities for summer will be watering the plant and pest control. 
 
 
 
