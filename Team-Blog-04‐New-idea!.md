@@ -1,4 +1,5 @@
 # Update!
+## Idea 1:
 While we initially embarked on a journey through the seasons in Madison, we have decided to shift our focus to a more pressing and global issue: environmental conservation and combating global warming.
 
 ## What Stays the Same: A Turn-Based Adventure Through Four Seasons
