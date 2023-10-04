@@ -40,6 +40,7 @@ There will be three kinds of items on the map:
 
 <img width="205" alt="image" src="https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/109625714/2d7e53bf-aa52-4ae0-a82e-ad002f70fed4">
 
+
 ## Summer:
 the activities for summer will be watering the plant and pest control. 
 - Watering: The player needs to water the planted trees and flowers to ensure their growth. 
