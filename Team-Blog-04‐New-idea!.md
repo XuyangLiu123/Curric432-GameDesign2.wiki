@@ -60,6 +60,10 @@ the activities for summer will be watering the plant and pest control.
 - Snow Removal: Winter brings snow that covers the landscape. The player must clear paths by shoveling snow and allowing access to different areas (like the place you plant your tree). However, there is ice under snow. When a player steps on the ice, they can only move forward until they hit a wall or reach an area where there is no ice.
 <img width="261" alt="image" src="https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/109625714/8dc9c692-331e-4eba-94a8-18bea58024ee">
 
+# GDD
+https://docs.google.com/document/d/1o-DweofLdN842BYUhlpXWVpC1VMIrl9X00BdbJesGF0/edit?usp=sharing
+
+
 
 
 
