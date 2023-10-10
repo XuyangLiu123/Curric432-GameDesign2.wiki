@@ -33,6 +33,7 @@ Summer goal: Enable the flow of water to nurture the seed's growth.
 However, players may encounter an obstacle, as a rock obstructs the path to access the water source.
 A helpful fairy intervenes, providing guidance to the player, and suggesting they utilize the time machine to return to the spring level.
 <img width="667" alt="Screen Shot 2023-10-09 at 7 23 20 PM" src="https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/125947931/acda12a7-8996-4960-9453-521d3026f51a">
+
 then player can push the rock away
 <img width="665" alt="Screen Shot 2023-10-09 at 7 23 56 PM" src="https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/125947931/2c9d1f6b-7f11-4f31-8798-727883252a41">
 <img width="623" alt="Screen Shot 2023-10-09 at 7 24 10 PM" src="https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/125947931/e1353d8c-d4b0-4e94-b70f-80ce7948cdba">
