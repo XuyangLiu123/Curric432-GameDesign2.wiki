@@ -44,4 +44,5 @@ then player can push the rock away
 
 <img width="623" alt="Screen Shot 2023-10-09 at 7 24 10 PM" src="https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/125947931/e1353d8c-d4b0-4e94-b70f-80ce7948cdba">
 
-Returning to summer once more, players find that the pathway for watering the seed remains obstructed.
+# GDD Update
+https://docs.google.com/document/d/1o-DweofLdN842BYUhlpXWVpC1VMIrl9X00BdbJesGF0/edit?usp=sharing
