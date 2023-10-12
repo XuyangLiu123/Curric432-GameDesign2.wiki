@@ -2,6 +2,10 @@
 Thanks to valuable insights from our playtest and constructive input from our classmates. 
 We've implemented some exciting changes aimed at creating more meaningful connections between game levels.
 
+# New name for our game: ChronoPlant
+The name "ChronoPlant" perfectly encapsulates the essence of the game. "Chrono" signifies time, reflecting the core mechanic of time manipulation via the time machine. "Plant" represents the central goal of nurturing and cultivating a garden throughout the changing seasons. Together, "ChronoPlant" portrays a game where time and growth intertwine, challenging players to solve puzzles by skillfully navigating the passage of time. It's a name that embodies both the gameplay mechanics and the thematic core of the game.
+
+
 ## Spring: Unchanged Core Mechanics
 
 Our spring season remains rooted in the core mechanic of box pushing. Players are tasked with strategically maneuvering seeds to specific locations on the map. This game element remains unchanged and serves as the foundation for the evolving gameplay.
