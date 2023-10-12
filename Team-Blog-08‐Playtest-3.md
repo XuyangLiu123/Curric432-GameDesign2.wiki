@@ -33,3 +33,11 @@ Constructive Feedback:
 - Recommended working on the fairy character's dialogue to better communicate with the player.
 - Suggested using different background colors to distinguish between seasons.
 - Shared ideas for enhancing the Autumn and Winter levels, such as using wind to blow leaves or making leaf piles more challenging to clean.
+
+# Three Critical Questions for Our Game in the Digital Version:
+
+1.How do we effectively communicate the unique time-travel and season-changing mechanics to players without overwhelming them with complex instructions?
+
+2.In what ways can we maintain a balance between providing guidance and allowing players to discover solutions independently while ensuring they understand the connection between spring and summer seasons?
+
+3.How can we ensure that players are engaged and motivated to return to previous seasons to address challenges, promoting critical thinking and strategic planning in our game?
