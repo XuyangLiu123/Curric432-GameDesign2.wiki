@@ -14,7 +14,7 @@
 
 ![](https://imgur.com/VFLyjaK)
 
-	Another challenge arose when, during the start of development, we realized that what I was creating wasn’t exactly matching the vision the team had. I had, at first, developed the game with fluid, continuous movement of both the player and any obstacles they had to push, such as seeds and blocks. However, the team as a whole wanted discrete movement, where the player and obstacles move one tile at a time. This resulted in me having to essentially restart development over again. Getting the general framework setup again was easy because I had already done so. The tricky part was implementation. In order to get the movement how we wanted, I created a class that manages the position of all interactable objects. If, for example, the player pressed the “W” key to move up, then the game checks:
+Another challenge arose when, during the start of development, we realized that what I was creating wasn’t exactly matching the vision the team had. I had, at first, developed the game with fluid, continuous movement of both the player and any obstacles they had to push, such as seeds and blocks. However, the team as a whole wanted discrete movement, where the player and obstacles move one tile at a time. This resulted in me having to essentially restart development over again. Getting the general framework setup again was easy because I had already done so. The tricky part was implementation. In order to get the movement how we wanted, I created a class that manages the position of all interactable objects. If, for example, the player pressed the “W” key to move up, then the game checks:
 
 Is the space above the player empty?
 
