@@ -3,5 +3,5 @@ My role in this group is the producer. I'm tasked with overseeing the developmen
 I also take on a small part of the designer's work, which is designing our games. In my opinion, the four roles in our team, namely producer, programmer, designer, and artist, require different workloads. I think the programmer and designer require the most work, followed by artist, and my role, producer, requires the least amount of work. In order to ensure a balance between the workload of the four of us, I chose to share part of the designer's workload.
 # Personal Goals
 My goal is pretty simple: I want to make sure we finish a game level that works well and is fun to play. The level will cover all four seasons, making it like a journey through different times of the year. I really love making games, and this goal shows my passion for creating a game that's interesting and keeps players hooked. I'm excited to use smart planning and cool ideas to make this game level awesome. It's all about putting in the effort to make a game that people will enjoy and remember.\
-This is our latest version, lucky achieved my goal very well.
+This is our latest version, lucky achieved my goal very well.\
 <img width="371" alt="image" src="https://github.com/XuyangLiu123/Curric432-GameDesign2/assets/109625714/909a8fd0-eb3e-4efa-99e9-64356106243c">
