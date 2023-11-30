@@ -1,6 +1,6 @@
-#What was your role on the project?
+# What was your role on the project?
  My role on our project, ChronoPlant, is the lead programmer. Our project is a puzzle game based around fulfilling objectives depending on the current season, such as planting a seed in spring and providing water for it in the summer. The main catch is that whatever the player does in one season is reflected in the upcoming seasons. The player can then travel through time and fix whatever mistakes may have been made in order to progress. Also, different seasons have different obstacles that may require time travel to help traverse. 
-#What where your personal goals?
+# What where your personal goals?
  I had several personal goals for the project. The first goal is to learn how to better collaborate in a group setting for a project such as a video game. Another one of my goals was to get more experience in the process of developing, iterating, and crafting a video game. Since I was a child, I have always wanted to be able to make video games, and this project was just the step I needed to get started. Finally, I wanted to end up creating something that I could look at and be proud of finishing. I’ve started plenty of similar projects on my own time previously, but I’ve never completed them. Producing a finished project like this would be a new step in my development as a programmer and game designer. 
 What are 2-3 challenges you've faced so far, and how did you handle them?
  So far, I’ve faced a few challenges. The first, most apparent challenge was learning how to actually program the game. For the game, we chose to use Unity because of Kitty’s experience with it. At first, I wasn’t even sure Unity would be able to run at all on my laptop, but that turned out to not even be a problem. This segued into me having to actually learn how to use Unity and C#, the main programming language for Unity. As a computer science major, learning the basics of C# was easy due to its similarity with a lot of the programming languages I have had to learn and use. What was harder was learning how to use C# with all the systems provided within Unity to create the desired game mechanics. Thankfully, Unity has been around for years, and there are quite literally a ton of guides and forum posts online that were able to provide guidance and help. 
@@ -11,9 +11,9 @@ Is the space above the player occupied by a moveable object? If so, can the obje
 Depending on these checks, that will determine if the player/any blocks actually move. Despite having the idea of how to do this, it still took a while to get it programmed and actually into the game. There were a lot more edge cases and tricky situations than originally expected (but that’s just how programming anything goes). 
 
 
-#What work do you have left to do for the finished game?
+# What work do you have left to do for the finished game?
  
-#What else do you wish you could do if you had more time, resources, or help for the project?
+# What else do you wish you could do if you had more time, resources, or help for the project?
  
-#What is the biggest lesson you've learned from working on this project?
+# What is the biggest lesson you've learned from working on this project?
 
