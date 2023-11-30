@@ -29,3 +29,4 @@ Initially, our game design took a different path, focusing on survival within a 
 The absence of a key team member due to illness presented a substantial hurdle, but instead of succumbing to the setback, we explored alternative solutions, even considering a shift to a board game format. Fortunately, our team's adaptability and resilience came to the forefront, and we welcomed our programmer back, ensuring the project's continuity.
 Collaboration has also been a crucial lesson. Regular team meetings served as a compass, guiding us through challenges and aligning our efforts. Balancing workloads among team members became essential, emphasizing the significance of shared responsibilities and mutual support.
 
+
