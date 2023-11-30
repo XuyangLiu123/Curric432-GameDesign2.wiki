@@ -18,10 +18,15 @@ Is the space above the player occupied by a wall or immovable block?
 
 Is the space above the player occupied by a moveable object? If so, can the object be moved up as well?
 
-Depending on these checks, that will determine if the player/any blocks actually move. Despite having the idea of how to do this, it still took a while to get it programmed and actually into the game. There were a lot more edge cases and tricky situations than originally expected (but that’s just how programming anything goes). 
+Depending on these checks, that will determine if the player/any blocks actually move. Despite having the idea of how to do this, it still took a while to get it programmed and actually into the game. There were a lot more edge cases and tricky situations than originally expected (but that’s just how programming anything goes). The end result though, mechanically, is a product that fits our idea and was worth putting the time towards. 
+
+The biggest challenge that I’ve personally faced is honestly just having time to actually work on the game. Between my other classes being big project classes, being the president of my fraternity, having to work 20-25 hours per week, having a girlfriend/social life, and generally poor discipline, my time is hard to manage. For me though, I’m at my best working on something in crunch time, so I still feel I’m producing the results that I need to. 
+
 
 
 # What work do you have left to do for the finished game?
+
+ The majority of work left has to go more towards assets, animations, and level design. All the core systems of time travel, how each season works, and player interaction with objects are essentially complete. There’s a saying that 80% of the work goes towards 20% of a project, and that 20% of the work goes towards 80% of the project. I feel like this is a fitting statement towards my programming progress.
  
 # What else do you wish you could do if you had more time, resources, or help for the project?
  
